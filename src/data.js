@@ -20,7 +20,7 @@ export const profile = {
   ],
   contact: {
     email: "karhet10@gmail.com",
-    linkedin: "https://linkedin.com/in/heta-dilip-karani",
+    linkedin: "https://www.linkedin.com/in/heta-dilip-karani-583348314/",
     github: "https://github.com/karaniheta",
     leetcode: "https://leetcode.com/u/UM0TnbzET9/",
   },
