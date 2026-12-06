@@ -11,7 +11,7 @@ export default function Skills() {
 
   return (
     <section id="skills" className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-      <SectionHeading kicker="05 // sticker pile" title="Tech Stack" color="pink" rotate={2} />
+      <SectionHeading kicker="04 // sticker pile" title="Tech Stack" color="pink" rotate={2} />
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map((group, groupIdx) => (

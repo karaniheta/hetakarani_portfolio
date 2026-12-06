@@ -97,7 +97,7 @@ function ProjectCard({ project, index }) {
 export default function Projects() {
   return (
     <section id="projects" className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-      <SectionHeading kicker="04 // shipped" title="Featured Projects" color="coral" rotate={-1.5} />
+      <SectionHeading kicker="03 // shipped" title="Featured Projects" color="coral" rotate={-1.5} />
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, idx) => (

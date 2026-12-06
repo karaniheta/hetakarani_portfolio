@@ -7,7 +7,7 @@ export default function EducationAndBadges() {
   return (
     <section id="education" className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <SectionHeading
-        kicker="02 // education & wins"
+        kicker="01 // education & wins"
         title="Education & Wins"
         color="sun"
         rotate={-1.5}

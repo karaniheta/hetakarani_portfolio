@@ -14,7 +14,6 @@ export default function Navbar({ dark, onToggleDark }) {
   }, [prefersReduced]);
 
   const navLinks = [
-    { href: "#about", label: "About" },
     { href: "#education", label: "Education" },
     { href: "#experience", label: "Work" },
     { href: "#projects", label: "Projects" },
@@ -28,7 +27,7 @@ export default function Navbar({ dark, onToggleDark }) {
         aria-label="Primary navigation"
         className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2"
       >
-        {/* Left: Spinner-to-name sticker + Build status */}
+        {/* Left: Spinner-to-name sticker */}
         <div className="flex items-center gap-2.5">
           <a
             href="#top"
@@ -37,7 +36,7 @@ export default function Navbar({ dark, onToggleDark }) {
             {!loaded ? (
               <span className="inline-flex items-center gap-2 font-mono-dev text-xs font-bold">
                 <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-                <span>compiling...</span>
+                <span>loading...</span>
               </span>
             ) : (
               <motion.span
@@ -49,11 +48,6 @@ export default function Navbar({ dark, onToggleDark }) {
               </motion.span>
             )}
           </a>
-
-          <span className="sticker-sm font-mono-dev hidden items-center gap-1.5 rounded-full bg-[#2EE59D] px-3 py-1.5 text-xs font-bold text-[#141414] sm:inline-flex">
-            <span className="h-2 w-2 rounded-full bg-[#141414]" aria-hidden="true" />
-            Build: passing
-          </span>
         </div>
 
         {/* Right: Jump links + Dark/Light toggle */}

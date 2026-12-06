@@ -20,19 +20,11 @@ export const profile = {
   ],
   contact: {
     email: "karhet10@gmail.com",
-    phone: "+91-9136263059",
     linkedin: "https://linkedin.com/in/heta-dilip-karani",
     github: "https://github.com/karaniheta",
     leetcode: "https://leetcode.com/u/UM0TnbzET9/",
   },
 };
-
-export const devHumorStickers = [
-  { text: "Build: passing", variant: "status", color: "mint", rotate: -4 },
-  { text: "git commit -m 'it works'", variant: "mono", color: "sun", rotate: 3 },
-  { text: "0 bugs (trust me)", variant: "pill", color: "pink", rotate: -5 },
-  { text: "flutter pub get", variant: "mono", color: "sky", rotate: 4 },
-];
 
 export const experience = [
   {

@@ -6,7 +6,7 @@ import { DraggableSticker, SectionHeading, STICKER_COLORS } from "./StickerPrimi
 export default function Experience() {
   return (
     <section id="experience" className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-      <SectionHeading kicker="03 // git log" title="Experience" color="sky" rotate={1.5} />
+      <SectionHeading kicker="02 // git log" title="Experience" color="sky" rotate={1.5} />
 
       <div className="relative space-y-6 before:absolute before:bottom-6 before:left-5 before:top-6 before:hidden before:w-1 before:rounded-full before:bg-[#141414] dark:before:bg-white/30 sm:before:block sm:pl-12">
         {experience.map((job, idx) => (
